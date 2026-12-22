@@ -3764,5 +3764,7 @@ end
 end
 
 Library.Notify = Notify
+Library.CollectConfig = CollectConfigData
+Library.ApplyConfig = ApplyConfigData
 
 return Library
