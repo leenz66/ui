@@ -381,13 +381,13 @@ function Library.CreateWindow(config)
 	-- ============================================================
 	local BASE_W = 640                 -- lebar layout acuan; window lebih sempit dari ini => isi ikut mengecil
 	local MIN_W, MIN_H = 340, 220
-	local MIN_SCALE, MAX_SCALE = 0.5, 1.35
+	local MIN_SCALE, MAX_SCALE = 0.5, 0.85
 
 	local viewport = ScreenGui.AbsoluteSize
 	if viewport.X < 200 or viewport.Y < 200 then viewport = Vector2.new(1280, 720) end
 
-	local winH = math.clamp(viewport.Y * 0.85, MIN_H, 620)
-	local winW = math.clamp(winH * 1.65, MIN_W, math.max(MIN_W, viewport.X * 0.95))
+	local winH = math.clamp(viewport.Y * 1.0, MIN_H, 900)
+	local winW = math.clamp(winH * 1.58, MIN_W, math.max(MIN_W, viewport.X * 0.95))
 
 	local MainFrame = Instance.new("Frame")
 	MainFrame.Name = "MainFrame"
