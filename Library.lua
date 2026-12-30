@@ -2178,8 +2178,8 @@ end
 					ContainerStroke.Color = isOpen and COLOR_TEXT_WHITE or COLOR_BOX_BORDER
 					if isOpen then
 						local totalHeight = (#options * 26) + 8
-						OptionHolder.Size = UDim2.new(1, 0, 0, math.min(totalHeight, 130))
-						Container.Size = UDim2.new(1, 0, 0, 52 + math.min(totalHeight, 130) + 4)
+						OptionHolder.Size = UDim2.new(1, 0, 0, math.min(totalHeight, 190))
+						Container.Size = UDim2.new(1, 0, 0, 52 + math.min(totalHeight, 190) + 4)
 					else
 						Container.Size = UDim2.new(1, 0, 0, 52)
 					end
