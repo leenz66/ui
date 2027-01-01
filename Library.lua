@@ -3764,6 +3764,12 @@ end
 end
 
 Library.Notify = Notify
+
+function Library.AutoSave(folder)
+	if SaveConfig(folder, "autosave", CollectConfigData()) then
+		SetAutoload(folder, "autosave")
+	end
+end
 Library.CollectConfig = CollectConfigData
 Library.ApplyConfig = ApplyConfigData
 
